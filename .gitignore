@@ -8,4 +8,18 @@ wheels/
 
 # Virtual environments
 .venv
+venv/
+ENV/
+
+# Environment variables
 .env
+
+# Database
+*.db
+
+# IDE
+.vscode/
+.idea/
+
+# Python version file
+.python-version
